@@ -18,3 +18,5 @@ javascript
 @import "../node_modules/bootstrap/scss/bootstrap";
 ```
 4. vscode下の Watch Sass をクリックすると、scss/　以下に 専用のcssが生成されるので、これを index.html で利用する。
+
+custom.scss 内で変数を変更する場合は https://getbootstrap.com/docs/5.2/customize/sass/ を参照する。
