@@ -17,3 +17,4 @@ javascript
 ```scss
 @import "../node_modules/bootstrap/scss/bootstrap";
 ```
+4. vscode下の Watch Sass をクリックすると、scss/　以下に 専用のcssが生成されるので、これを index.html で利用する。
